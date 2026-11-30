@@ -1,7 +1,7 @@
 <h1 align="center">Hey, I'm Ashish 👋</h1>
 <p align="center">
   <b>AI & ML undergrad @ Sri Ramachandra Institute of Higher Education and Research · Chennai, India</b><br/>
-  I build ML systems that keep working after deployment, from MLOps pipelines on AWS to event-driven backend services.
+  I build ML systems that keep working after deployment, from MLOps pipelines to event-driven backend services.
 </p>
 
 <p align="center">
@@ -52,11 +52,9 @@ Third-year B.Tech CSE (AI & ML) student who likes taking projects all the way: n
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 
-**Cloud, DevOps & Tools**
+**Cloud & Tools**
 
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
-![SageMaker](https://img.shields.io/badge/SageMaker-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)
-![Step Functions](https://img.shields.io/badge/Step_Functions-FF4F8B?style=for-the-badge&logo=amazonaws&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
@@ -66,7 +64,7 @@ Third-year B.Tech CSE (AI & ML) student who likes taking projects all the way: n
 
 | Project | What it does | Stack |
 |---|---|---|
-| 🚗 [PlateLoop](https://github.com/ashishmanthena/plateloop) | Self-improving license plate detector on AWS: auto-labels new images with Bedrock, retrains, and only deploys a model that beats the live one on a golden set | AWS (SageMaker, Lambda, Step Functions, Bedrock), CDK, PaddleDetection, OpenVINO |
+| 🚗 [PlateLoop](https://github.com/ashishmanthena/plateloop) | Self-improving license plate detector on AWS: auto-labels new images with Bedrock, retrains, and only deploys a model that beats the live one on a golden set | AWS, PaddleDetection, OpenVINO |
 | 🎮 [2048 RL Agent](https://github.com/ashishmanthena/2048-td-learning-agent) | Teaches itself 2048 through self-play with TD(0) and n-tuple networks, reaching the 2048 tile in **94.6%** of 1,000 test games | Python, NumPy, Numba |
 | 🛡️ [SupplyGuard](https://github.com/ashishmanthena/supplyguard) | Scores supplier risk from five data sources and predicts next-month disruptions, with a what-if simulator dashboard | Python, scikit-learn, Flask, Plotly.js |
 | 🦠 [Malware Classifier](https://github.com/ashishmanthena/malware-family-classifier) | Converts executables into grayscale images and classifies malware families | Python, scikit-learn, PyTorch |
