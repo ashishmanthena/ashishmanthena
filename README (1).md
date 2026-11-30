@@ -75,13 +75,6 @@ Third-year B.Tech CSE (AI & ML) student who likes taking projects all the way: n
 
 Coursework: [Reinforcement Learning lab](https://github.com/ashishmanthena/reinforcement-learning-lab) · [Computer Networks lab](https://github.com/ashishmanthena/computer-networks-lab-experiments)
 
-### GitHub stats
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=ashishmanthena&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ashishmanthena&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages"/>
-</p>
-
 ---
 
 <p align="center"><i>Always building something. Open to internships and collaborations.</i></p>
