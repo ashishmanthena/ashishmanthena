@@ -81,9 +81,3 @@ Third-year AI & ML student who likes taking projects all the way, not just train
 | 🌐 [Multi-Branch Network](https://github.com/ashishmanthena/multi-branch-enterprise-network) | HQ + five-branch network with NAT, a private WAN and DHCP | Cisco Packet Tracer |
 
 <sub>📚 Coursework: [Reinforcement Learning lab](https://github.com/ashishmanthena/reinforcement-learning-lab) · [Computer Networks lab](https://github.com/ashishmanthena/computer-networks-lab-experiments)</sub>
-
----
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=14&duration=4000&pause=1000&color=8B949E&center=true&vCenter=true&width=500&lines=%24+git+commit+-m+%22always+building+something%22" alt="Sign-off"/>
-</p>****
