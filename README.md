@@ -4,7 +4,6 @@
 
 <p align="center">
   <b>AI & ML undergrad @ Sri Ramachandra Institute of Higher Education and Research · Chennai, India</b><br/>
-  I build ML systems end to end: training, deployment, monitoring, and making them improve on their own
 </p>
 
 <p align="center">
