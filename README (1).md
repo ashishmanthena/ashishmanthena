@@ -1,6 +1,12 @@
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=26&duration=3000&pause=800&color=22C55E&center=true&vCenter=true&width=640&lines=hi%2C+I'm+Ashish+%F0%9F%91%8B;I+build+models+that+retrain+themselves;train+%E2%86%92+deploy+%E2%86%92+monitor+%E2%86%92+repeat" alt="Typing intro"/>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=26&duration=3000&pause=800&color=22C55E&center=true&vCenter=true&width=640&repeat=false&lines=hi%2C+I'm+Ashish+%F0%9F%91%8B" alt="Typing intro"/>
 </p>
+
+<p align="center">
+  <b>AI & ML undergrad @ Sri Ramachandra Institute of Higher Education and Research · Chennai, India</b><br/>
+  I build ML systems end to end: training, deployment, monitoring, and making them improve on their own
+</p>
+
 <p align="center">
   <a href="mailto:ashish.manthena@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
   <!-- <a href="https://www.linkedin.com/in/YOUR-LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a> -->
@@ -15,7 +21,7 @@ Third-year AI & ML student who likes taking projects all the way, not just train
 - 🎓 B.Tech CSE (AI & ML) · **CGPA 8.75**
 - 💼 Interned at **Stepping Edge Technologies** and **FINT Solutions**
 - ☁️ **AWS Academy Graduate**, Machine Learning Foundations
-- 🏆 Presented *AI-Powered Doppelganger Detector* at Tech Expo '25, SRFET
+- 🏆 Presented *AI-Powered Doppelganger Detector* at Tech Expo '25, SRET
 - 🔨 Currently making my projects production-ready
 - 📍 Chennai, India
 
@@ -80,4 +86,4 @@ Third-year AI & ML student who likes taking projects all the way, not just train
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=14&duration=4000&pause=1000&color=8B949E&center=true&vCenter=true&width=500&lines=%24+git+commit+-m+%22always+building+something%22" alt="Sign-off"/>
-</p>
+</p>****
